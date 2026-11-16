@@ -1,6 +1,9 @@
 # ouiTravel
 This project is an all-in-one convenient stop for planning vacations, business trips, and other essential travel opportunities. It offers a simple way for a user to keep track of all their upcoming excursions.
 
+**THE FOLLOWING REPO NO LONGER REPRESENTS THE CURRENT STATE OF OUITRAVEL**
+See the new website [here](https://ouitravel.jiebinliang.com/)
+
 ## Features
 * Trip Management
 * Flight/Hotel/Activity Bookings
